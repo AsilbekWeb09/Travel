@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foydalanuvchilar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      margin: 0;
+      background-color: #f5f5f5;
+    }
+    .sidebar {
+      width: 200px;
+      background-color: #333;
+      height: 100vh;
+      color: white;
+      padding: 20px;
+    }
+    .sidebar h3 {
+      margin-top: 0;
+    }
+    .sidebar a {
+      display: block;
+      color: white;
+      margin: 15px 0;
+      text-decoration: none;
+    }
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+    .main {
+      flex: 1;
+      padding: 30px;
+      overflow-x: auto;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      text-align: left;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+    .actions button {
+      margin-right: 5px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      color: white;
+    }
+    .view-btn { background-color: #2196F3; }
+    .edit-btn { background-color: #FF9800; }
+    .delete-btn { background-color: #F44336; }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h3>Admin Panel</h3>
+    <a href="dashboard.html">Bosh sahifa</a>
+    <a href="users.html">Foydalanuvchilar</a>
+    <a href="#">Xabarlar</a>
+    <a href="#">Chiqish</a>
+  </div>
+
+  <div class="main">
+    <div class="card">
+      <h2>Foydalanuvchilar ro'yxati</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Ism</th>
+            <th>Email</th>
+            <th>Ro‘yxatga olingan sana</th>
+            <th>Harakatlar</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Ali Karimov</td>
+            <td>ali.karimov@gmail.com</td>
+            <td>2025-04-10</td>
+            <td class="actions">
+              <button class="view-btn">Ko‘rish</button>
+              <button class="edit-btn">Tahrirlash</button>
+              <button class="delete-btn">O‘chirish</button>
+            </td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Malika Zokirova</td>
+            <td>malika.zokirova@mail.uz</td>
+            <td>2025-04-08</td>
+            <td class="actions">
+              <button class="view-btn">Ko‘rish</button>
+              <button class="edit-btn">Tahrirlash</button>
+              <button class="delete-btn">O‘chirish</button>
+            </td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Shohruh Mamadaliyev</td>
+            <td>shoh.m@gmail.com</td>
+            <td>2025-04-05</td>
+            <td class="actions">
+              <button class="view-btn">Ko‘rish</button>
+              <button class="edit-btn">Tahrirlash</button>
+              <button class="delete-btn">O‘chirish</button>
+            </td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Dilshod Xolmatov</td>
+            <td>dilshodx78@gmail.com</td>
+            <td>2025-04-02</td>
+            <td class="actions">
+              <button class="view-btn">Ko‘rish</button>
+              <button class="edit-btn">Tahrirlash</button>
+              <button class="delete-btn">O‘chirish</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

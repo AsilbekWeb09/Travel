@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Asosiy sahifa | Sayt.uz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, rgb(48, 47, 47), rgb(35, 33, 33));
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      display: block;
+    }
+    nav a:hover {
+      background-color: #444;
+    }
+    section {
+      padding: 50px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .services, .news {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      width: 300px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: black;
+    }
+    .about, .contact {
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      line-height: 1.6;
+    }
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Travel</h1>
+    <p>Professional veb xizmatlar, yangiliklar va interaktiv tizimlar</p>
+  </header>
+
+  <nav>
+    <a href="#">Bosh sahifa</a>
+    <a href="#xizmatlar">Xizmatlar</a>
+    <a href="#yangiliklar">Yangiliklar</a>
+    <a href="#biz-haqimizda">Biz haqimizda</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+
+  <!-- Xizmatlar -->
+  <section id="xizmatlar">
+    <h2 class="section-title">Xizmatlarimiz</h2>
+    <div class="services">
+      <div class="card">
+        <h3>🌐 Web Dasturlash</h3>
+        <p>Ko‘p yillik tajribaga ega jamoamiz siz uchun zamonaviy saytlar yaratadi.</p>
+      </div>
+      <div class="card">
+        <h3>📈 SEO Optimallashtirish</h3>
+        <p>Google qidiruvida yuqori natijalar olish uchun to‘liq optimallashtiramiz.</p>
+      </div>
+      <div class="card">
+        <h3>🔧 Texnik Yordam</h3>
+        <p>24/7 qo‘llab-quvvatlash va maslahat xizmati.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yangiliklar -->
+  <section id="yangiliklar">
+    <h2 class="section-title">So‘nggi yangiliklar</h2>
+    <div class="news">
+      <div class="card">
+        <h3>✅ Yangi dizayn!</h3>
+        <p>Saytimiz yangi dizaynga o‘tdi. Endi ishlatish yanada qulayroq.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 1000+ foydalanuvchi</h3>
+        <p>Biz bilan birga bo‘lganingiz uchun tashakkur — sizlar bilan kuchliroqmiz!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Biz haqimizda -->
+  <section id="biz-haqimizda">
+    <h2 class="section-title">Biz haqimizda</h2>
+    <div class="about">
+      <p>Biz — Sayt.uz jamoasi, 2024 yildan beri onlayn xizmatlar, veb dasturlash, va foydalanuvchilarni raqamli dunyo bilan bog‘lashda faoliyat yuritamiz. Maqsadimiz — har bir mijoz uchun ishonchli, qulay va samarali tizimlar yaratish.</p>
+    </div>
+  </section>
+
+  <!-- Aloqa -->
+  <section id="aloqa">
+    <h2 class="section-title">Aloqa</h2>
+    <div class="contact">
+      <p><strong>Email:</strong> info@sayt.uz</p>
+      <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+      <p><strong>Manzil:</strong> Toshkent shahri, Amir Temur ko‘chasi, 10-uy</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Sayt.uz. Barcha huquqlar himoyalangan.
+  </footer>
+
+</body>
+</html>

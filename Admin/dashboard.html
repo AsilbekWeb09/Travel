@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      margin: 0;
+      background: #f9f9f9;
+    }
+    .sidebar {
+      width: 200px;
+      background-color: #333;
+      height: 100vh;
+      color: white;
+      padding: 20px;
+    }
+    .sidebar h3 {
+      margin-top: 0;
+    }
+    .sidebar a {
+      display: block;
+      color: white;
+      margin: 15px 0;
+      text-decoration: none;
+    }
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+    .main {
+      flex: 1;
+      padding: 30px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f0f0f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h3>Admin Panel</h3>
+    <a href="./boshsahifa.html">Bosh sahifa</a>
+    <a href="./foydalanuvchilar.html">Foydalanuvchilar</a>
+    <a href="./xabarlar.html">Xabarlar</a>
+    <a href="./chiqish.html">Chiqish</a>
+  </div>
+  <div class="main">
+    <h2>Dashboard</h2>
+
+    <!-- Statistika -->
+    <div class="card">
+      <h3>📊 Statistika</h3>
+      <ul>
+        <li>Saytga tashriflar: <strong>1,250</strong></li>
+        <li>Yangi foydalanuvchilar: <strong>85</strong></li>
+        <li>Bugungi tashriflar: <strong>230</strong></li>
+        <li>Faol foydalanuvchilar: <strong>15</strong></li>
+      </ul>
+    </div>
+
+    <!-- Foydalanuvchilar ro'yxati -->
+    <div class="card">
+      <h3>👥 Foydalanuvchilar</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Ism</th>
+            <th>Email</th>
+            <th>Ro‘yxatdan o‘tgan sana</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Ali Karimov</td>
+            <td>ali@example.com</td>
+            <td>2025-04-10</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Malika Zokirova</td>
+            <td>malika@example.com</td>
+            <td>2025-04-08</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Shohruh M.</td>
+            <td>shoh@example.com</td>
+            <td>2025-04-07</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- So‘nggi xabarlar -->
+    <div class="card">
+      <h3>💬 So‘nggi xabarlar</h3>
+      <ul>
+        <li><strong>Malika:</strong> Saytingiz dizayni juda yoqdi, rahmat!</li>
+        <li><strong>Ali:</strong> Parolni unutdim, iltimos yordam bering.</li>
+        <li><strong>Mehri:</strong> Yangi maqola qachon chiqadi?</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
